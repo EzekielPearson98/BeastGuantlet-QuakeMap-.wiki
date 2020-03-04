@@ -1,1 +1,2 @@
-![GitHub Logo](Downloads/Beast Gauntlet/Beast Gauntlet-1.jpg)
+![Game map](Downloads/Beast Gauntlet/Beast Gauntlet-1.jpg)
+Format: ![Alt Text](url)
