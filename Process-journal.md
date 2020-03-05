@@ -1,3 +1,7 @@
-Expectation: by the assignment deadline, you should have at least two entries in your process journal:
-One with some notes on you deciding what to do for the project.
-One with an update that you created a first pass on a top-down 2D map, including a link to the map (which should be on a separate page in your repository wiki). If you can provide any insight about the design process or decisions you made, that's great!draft
+# 3/3/2020
+## Ezekiel
+* The left side of the level was created today need to figure out more about the lighting for the game, i also have to finish building the entire map before i ad the traps. here what it looks like so far in a playable out look.
+
+![](https://user-images.githubusercontent.com/60495754/75955270-21d7ca80-5e7b-11ea-8b9c-73eca685b0bb.PNG)
+
+### 2D look at the [Map](https://github.com/EzekielPearson98/BeastGauntlet-QuakeMap-/wiki/2d-Top-Down-map)
