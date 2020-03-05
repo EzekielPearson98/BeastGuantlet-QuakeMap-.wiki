@@ -1,1 +1,6 @@
-draft
+What is the project? If you can come up with a name for the level, mention it here.
+What are the level's goals? What is the level trying to do? Is it intended for teams or free for all?
+What is the setting and theme of the level? Any good reasons you chose these? Do the reinforce or dovetail with the goal of the level? (if not, no big deal)
+Make this more about the level itself as opposed to about how your teacher is making you do this to help you get a job or get better at level design. In other words, don't talk about you, talk about the level. 
+
+_Beast Gauntlet_ is a multiplayer map that can be used for the game _Quake_. the goal of this map is to eliminate the other player either in a team death match forte or in free-for-all match, while trying to challenge the players skill in close courter combat. the theme of this level is to fight inside a monster arena to fight to the death. the reason I chose this was because of the_ call of duty_ map _NukeTown_ which inspired me in its symmetrical style and close courter combat I wanted to create a map that is similar to it but plays by a different set, like adding lava and traps to the game to bring a more diverse set of traps. i thought a lot about how t o create a level that actually brings players in and wants to play the a map multiple times and not just once.
