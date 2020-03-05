@@ -1,5 +1,5 @@
 Welcome to the Beast Gauntlet (Quake Map)
-!For more information check out the following:
+For more information check out the following:
 
 * [2d Top Down Map](https://github.com/EzekielPearson98/BeastGauntlet-QuakeMap-/wiki/2d-Top-Down-map)
 * [Manifesto](https://github.com/EzekielPearson98/BeastGauntlet-QuakeMap-/wiki/Manifesto) 
