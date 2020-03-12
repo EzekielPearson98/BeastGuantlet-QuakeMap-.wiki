@@ -1,3 +1,7 @@
+# 3/11/2020
+## Ezekiel
+*finally was able to post the greybox of the level but still needs more tweeks to make it equal to the game topdown map.
+
 # 3/3/2020
 ## Ezekiel
 * The left side of the level was created today need to figure out more about the lighting for the game, i also have to finish building the entire map before i ad the traps. here what it looks like so far in a playable out look.
