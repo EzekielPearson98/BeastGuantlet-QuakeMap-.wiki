@@ -1,3 +1,7 @@
+# 3/12/2020
+## Ezekiel
+* video will be posted soon was so caught up with making the level forgot to get the players to play it.
+
 # 3/11/2020
 ## Ezekiel
 *finally was able to post the greybox of the level but still needs more tweeks to make it equal to the game topdown map.
