@@ -1,6 +1,6 @@
 # 3/12/2020
 ## Ezekiel
-* video will be posted soon was so caught up with making the level forgot to get the players to play it.
+* video will be posted soon was so caught up with making the level forgot to get the players to play it. will fix that later on today.
 
 # 3/11/2020
 ## Ezekiel
