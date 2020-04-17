@@ -1,7 +1,6 @@
 # 3/16/2020
 ## Ezekiel
 * the map design is finished but the might be more updates yet to come. 
-![](https://user-images.githubusercontent.com/60495754/79490131-05828e00-7fe2-11ea-8195-e99dbbeb2e62.PNG)
 ![](https://user-images.githubusercontent.com/60495754/79531860-2924f300-8039-11ea-975a-973cd5f47f7d.PNG)
 ![](https://user-images.githubusercontent.com/60495754/79531863-2a562000-8039-11ea-92c9-1a340f4234f9.PNG)
 ![](https://user-images.githubusercontent.com/60495754/79531865-2a562000-8039-11ea-8aa8-be4e00da0f6b.PNG)
