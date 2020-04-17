@@ -1,4 +1,4 @@
-# 3/16/2020
+# 4/16/2020
 ## Ezekiel
 * the map design is finished but the might be more updates yet to come. 
 ![](https://user-images.githubusercontent.com/60495754/79531860-2924f300-8039-11ea-975a-973cd5f47f7d.PNG)
@@ -10,7 +10,7 @@
 ![](https://user-images.githubusercontent.com/60495754/79531876-2cb87a00-8039-11ea-8b89-84d111131543.PNG)
 ![](https://user-images.githubusercontent.com/60495754/79531878-2d511080-8039-11ea-94b5-693ebc46a607.PNG)
 
-# 3/15/2020
+# 4/15/2020
 ## Ezekiel
 * today I started the texturing of my level I plan to add liquid and moving object to the map but right now having some issues with sky boxing. but I posted a new design to the 2d top down map 
 ![](https://user-images.githubusercontent.com/60495754/79490131-05828e00-7fe2-11ea-8195-e99dbbeb2e62.PNG)
