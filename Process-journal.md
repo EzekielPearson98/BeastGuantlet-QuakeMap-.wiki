@@ -1,5 +1,10 @@
 # 4/16/2020
 ## Ezekiel
+*I added a video showing of my level if you want to check it out look at the link below. To enjoy the video turn on captions.
+* [Level Preview Video](https://www.youtube.com/watch?v=m5jANrJzz-k)
+
+# 4/16/2020
+## Ezekiel
 * the map design is finished but the might be more updates yet to come. her are some images on how it looks like now 
 ![](https://user-images.githubusercontent.com/60495754/79531860-2924f300-8039-11ea-975a-973cd5f47f7d.PNG)
 ![](https://user-images.githubusercontent.com/60495754/79531863-2a562000-8039-11ea-92c9-1a340f4234f9.PNG)
